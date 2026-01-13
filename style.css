@@ -1,0 +1,479 @@
+/* Neon Purple + Pink Portfolio Theme */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;600;800&display=swap');
+
+:root{
+  --bg:#0d0710;
+  --card:#0f0b14;
+  --muted:#bdb0c8;
+  --neon1:#a54cff;
+  --neon2:#ff49d1;
+  --glow: 0 0 18px rgba(165,76,255,0.18), 0 0 34px rgba(255,73,209,0.07);
+  --accent-grad: linear-gradient(135deg,var(--neon1),var(--neon2));
+}
+
+*{box-sizing:border-box;}
+body{
+  margin:0;
+  background: var(--bg);
+  color:#e9e5ef;
+  font-family:'Poppins',sans-serif;
+}
+
+/* HEADER */
+.site-header{
+  position:fixed;
+  top:0; left:0; right:0;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:18px 6%;
+  backdrop-filter: blur(6px);
+  z-index:999;
+}
+.logo{
+  font-size:1.7rem;
+  font-weight:800;
+}
+.logo .accent{
+  color:var(--neon2);
+}
+.nav{
+  display:flex;
+  gap:18px;
+}
+.nav-link{
+  color:var(--muted);
+  text-decoration:none;
+  font-weight:600;
+  transition:.2s;
+}
+.nav-link:hover, .nav-link.active{
+  color:white;
+}
+
+/* HAMBURGER */
+.hamburger{
+  display:none;
+  flex-direction:column;
+  gap:5px;
+  background:none;
+  border:none;
+  cursor:pointer;
+}
+.hamburger span{
+  width:26px;
+  height:3px;
+  background:white;
+  border-radius:3px;
+  transition:.3s;
+}
+
+.hamburger.is-active span:nth-child(1){transform: rotate(45deg) translate(6px,6px);}
+.hamburger.is-active span:nth-child(2){opacity:0;}
+.hamburger.is-active span:nth-child(3){transform: rotate(-45deg) translate(5px,-5px);}
+
+/* HERO */
+.hero{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:140px 6% 80px;
+}
+.hero-left{
+  max-width:680px;
+}
+.glitch{
+  font-size:3rem;
+  font-weight:800;
+}
+.name{
+  background:var(--accent-grad);
+  -webkit-background-clip:text;
+  color:transparent;
+}
+.sub{
+  color:var(--neon2);
+  font-size:1rem;
+  margin-top:6px;
+}
+.lead{
+  color:var(--muted);
+  margin:16px 0;
+}
+
+.btn{
+  padding:10px 16px;
+  border-radius:10px;
+  text-decoration:none;
+  font-weight:700;
+  display:inline-block;
+  margin-right:10px;
+  transition:.2s;
+}
+.btn-primary{
+  background:var(--accent-grad);
+  color:#000;
+}
+.btn-ghost{
+  border:1px solid var(--neon2);
+  color:var(--neon2);
+}
+
+/* SOCIAL */
+.social{
+  display:flex;
+  gap:14px;
+  margin-top:14px;
+}
+.social a{
+  font-size:1.4rem;
+  color:var(--muted);
+  transition:.25s;
+}
+.social a:hover{
+  color:var(--neon2);
+  text-shadow:0 0 10px var(--neon2);
+}
+
+/* AVATAR */
+.avatar-ring{
+  position:relative;
+  width:300px;
+  height:300px;
+  display:grid;
+  place-items:center;
+}
+.avatar{
+  width:220px;
+  height:220px;
+  border-radius:50%;
+  object-fit:cover;
+  border:4px solid rgba(255,255,255,0.1);
+}
+.ring{
+  position:absolute;
+  border-radius:50%;
+  mix-blend-mode:screen;
+}
+.ring-1{
+  width:300px;
+  height:300px;
+  border:2px solid rgba(165,76,255,0.3);
+}
+.ring-2{
+  width:240px;
+  height:240px;
+  border:2px dashed rgba(255,73,209,0.2);
+}
+.ring-3{
+  width:180px;
+  height:180px;
+  border:2px solid rgba(255,73,209,0.15);
+}
+
+/* SECTIONS */
+.section{
+  padding:80px 6%;
+}
+.section-title{
+  font-size:2rem;
+  margin-bottom:24px;
+}
+.section-title span{
+  color:var(--neon2);
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  gap:20px;
+}
+.services-grid{
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+}
+.projects-grid{
+  grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
+}
+
+/* CARDS */
+.card, .project-card{
+  padding:20px;
+  background:#140b18;
+  border-radius:14px;
+  box-shadow:var(--glow);
+}
+.project-card{
+  transition:0.35s;
+}
+.project-card:hover{
+  transform:translateY(-10px) scale(1.02);
+  box-shadow:0 0 15px var(--neon2), 0 0 35px rgba(255,73,209,0.4);
+}
+
+.proj-media{
+  height:160px;
+  background-size:cover;
+  background-position:center;
+  border-radius:8px;
+}
+
+/* MATHS IMAGE */
+.maths-img{
+  height:160px;
+  border-radius:10px;
+  background: radial-gradient(circle, #35224d, #120b18);
+  position:relative;
+}
+.maths-img::after{
+  content: \"Functions • Domain • Range • f(x)\";
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%, -50%);
+  color:#ff49d1;
+  text-shadow:0 0 12px #ff49d1;
+  font-size:1rem;
+}
+
+/* SKILLS */
+.skills-list{
+  max-width:900px;
+  margin:auto;
+  display:grid;
+  gap:14px;
+}
+.skill-head{
+  display:flex;
+  justify-content:space-between;
+  margin-bottom:6px;
+}
+.progress{
+  background:#1d1520;
+  height:12px;
+  border-radius:8px;
+}
+.bar{
+  height:100%;
+  border-radius:8px;
+  background:var(--accent-grad);
+}
+
+/* TIMELINE */
+.timeline{
+  max-width:900px;
+  margin:auto;
+  display:grid;
+  gap:20px;
+}
+.timeline-item{
+  padding:16px;
+  border-left:4px solid var(--neon1);
+  background:#130b17;
+  border-radius:10px;
+}
+
+/* CONTACT */
+.contact-grid{
+  display:grid;
+  grid-template-columns:1fr 360px;
+  gap:24px;
+  max-width:1000px;
+  margin:auto;
+}
+.contact-form input,
+.contact-form textarea{
+  width:100%;
+  padding:12px;
+  background:#0b0710;
+  border-radius:8px;
+  border:1px solid rgba(255,255,255,0.05);
+  color:white;
+}
+.contact-info{
+  padding:20px;
+  background:#140b18;
+  border-radius:10px;
+}
+
+/* FOOTER */
+.site-footer{
+  text-align:center;
+  padding:30px;
+  color:var(--muted);
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .hero{
+    flex-direction:column-reverse;
+    text-align:center;
+  }
+
+  .nav{
+    display:none;
+  }
+
+  .hamburger{
+    display:flex;
+  }
+
+  .nav.open{
+    display:flex;
+    flex-direction:column;
+    position:absolute;
+    top:70px;
+    right:20px;
+    background:#1a0f22;
+    padding:20px;
+    border-radius:10px;
+    gap:12px;
+    box-shadow:var(--glow);
+  }
+
+  .contact-grid{
+    grid-template-columns:1fr;
+  }
+}
+/* ============================= */
+/* MATLAB CODE BLOCK STYLING     */
+/* ============================= */
+
+.matlab-box {
+  background: #120b18;
+  border-radius: 14px;
+  padding: 20px;
+  margin: 25px 0;
+  box-shadow: var(--glow);
+}
+
+.matlab-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: var(--neon2);
+}
+
+/* Code container */
+.matlab-code {
+  background: #0b0710;
+  border-left: 4px solid var(--neon1);
+  padding: 18px;
+  border-radius: 10px;
+  overflow-x: auto;
+  box-shadow: inset 0 0 15px rgba(165,76,255,0.15);
+}
+
+/* Code text */
+.matlab-code code {
+  font-family: "Courier New", Consolas, monospace;
+  font-size: 0.95rem;
+  color: #7CFC9A; /* MATLAB-style green */
+  line-height: 1.6;
+  display: block;
+  white-space: pre;
+}
+
+/* MATLAB comments */
+.matlab-code .comment {
+  color: #b38cff;
+  font-style: italic;
+}
+
+/* MATLAB keywords */
+.matlab-code .keyword {
+  color: #ff49d1;
+  font-weight: bold;
+}
+
+/* MATLAB functions */
+.matlab-code .func {
+  color: #4fdcff;
+}
+
+/* Explanation text */
+.matlab-explain {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+/* FILE / CHAPTER PREVIEW IMAGES */
+.file-img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.mlx-list {
+  list-style: none;
+  padding: 0;
+}
+
+.mlx-list li {
+  margin-bottom: 25px;
+  padding: 15px;
+  background: #111;
+  border-radius: 12px;
+}
+
+.mlx-list strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 18px;
+}
+/* ============================= */
+/* LAB ASSIGNMENT ACCORDION     */
+/* ============================= */
+
+.lab-accordion {
+  max-width: 900px;
+  margin: auto;
+  display: grid;
+  gap: 15px;
+}
+
+.lab-item {
+  background: #140b18;
+  border-radius: 14px;
+  box-shadow: var(--glow);
+  overflow: hidden;
+}
+
+.lab-header {
+  width: 100%;
+  text-align: left;
+  padding: 18px 20px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  background: none;
+  color: white;
+  border: none;
+  cursor: pointer;
+  position: relative;
+}
+
+.lab-header::after {
+  content: "+";
+  position: absolute;
+  right: 20px;
+  font-size: 1.4rem;
+  color: var(--neon2);
+  transition: 0.3s;
+}
+
+.lab-item.active .lab-header::after {
+  content: "−";
+}
+
+.lab-content {
+  max-height: 0;
+  overflow: hidden;
+  padding: 0 20px;
+  transition: max-height 0.4s ease;
+  color: var(--muted);
+}
+
+.lab-item.active .lab-content {
+  padding: 15px 20px 20px;
+  max-height: 300px;
+}
+

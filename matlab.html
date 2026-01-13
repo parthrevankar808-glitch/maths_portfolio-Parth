@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MATLAB Projects</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Use your existing style.css -->
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .matlab-page {
+      padding: 120px 6% 60px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .matlab-img {
+      width: 100%;
+      max-height: 90vh;
+      object-fit: contain;
+      border-radius: 14px;
+      margin: 30px 0;
+      background: #000;
+    }
+
+    .nav-btns {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="matlab-page">
+  <!-- MATLAB Live Script Files -->
+<h3 class="section-title">MATLAB <span>Live Script Files (.mlx)</span></h3>
+
+<p class="lead">
+  Download the MATLAB Live Script (.mlx) files below and open them using MATLAB.
+</p>
+
+<div class="matlab-box">
+
+  <ul class="mlx-list">
+    <li>
+      <strong>Question 1</strong><br>
+      <a href="mathlabex1.mlx" download class="btn btn-primary">
+        Download mathlabex1.mlx
+      </a>
+    </li>
+
+    <li>
+      <strong>Question 2</strong><br>
+      <a href="pa.mlx" download class="btn btn-primary">
+        Download pa.mlx
+      </a>
+    </li>
+
+    <li>
+      <strong>Question 3 – MATLAB</strong><br>
+      <a href="qu3.mlx" download class="btn btn-primary">
+        Download qu3.mlx
+      </a>
+    </li>
+
+    <li>
+      <strong>Question 4</strong><br>
+      <a href="untitled.mlx" download class="btn btn-primary">
+        Download untitled.mlx
+      </a>
+    </li>
+
+    <li>
+      <strong>Question 5</strong><br>
+      <a href="untitled2.mlx" download class="btn btn-primary">
+        Download untitled2.mlx
+      </a>
+    </li>
+  </ul>
+
+</div>
+
+
+  <h2 class="section-title">MATLAB <span>Projects</span></h2>
+
+  <!-- Short intro -->
+  <p class="lead">
+    MATLAB is used for numerical computation, data visualization, and
+    solving engineering and mathematical problems efficiently.
+  </p>
+
+  <!-- IMAGE 1 -->
+  <img src="matlab1.png" alt="MATLAB Sine Cosine Plot" class="matlab-img">
+
+  <!-- Code block -->
+  <div class="matlab-box">
+
+  <div class="matlab-title">
+    Question: Plot Sine and Cosine Functions
+  </div>
+
+  <div class="matlab-code">
+    <code>
+x = -2*pi : pi/10 : 2*pi;
+y1 = sin(x);
+y2 = cos(x);
+
+plot(x,y1,'ro-',x,y2,'b--');
+xlabel('x');
+ylabel('y');
+title('Sine and Cosine Plot');
+legend('sin(x)','cos(x)');
+    </code>
+  </div>
+
+  <div class="matlab-explain">
+    This MATLAB program plots sine and cosine functions on the same graph
+    to compare their periodic behavior.
+  </div>
+
+</div>
+
+<!-- SCREENSHOT BELOW THE CODE -->
+<img src="matlab1.png" alt="MATLAB Output Screenshot" class="matlab-img">
+
+
+  <!-- IMAGE 2 -->
+  <img src="matlab2.png" alt="MATLAB Area Under Curve" class="matlab-img">
+
+  <div class="matlab-box">
+    <div class="matlab-title">Area Under Curve</div>
+   
+    <div class="matlab-code">
+      <code>
+x = 0:0.1:5;
+y = x.^2;
+
+fill(x,y,'g');
+xlabel('x');
+ylabel('y');
+title('Area Under y = x^2');
+      </code>
+       
+    </div>
+    <div class="matlab-explain">
+      This shows the area under the curve using MATLAB's fill function.
+    </div>
+  </div>
+  <!-- SCREENSHOT BELOW THE CODE -->
+<img src="matlab2.png" alt="MATLAB Output Screenshot" class="matlab-img">
+
+
+  <!-- IMAGE 3 -->
+  <img src="matlab3.png" alt="MATLAB Practice Tasks" class="matlab-img">
+
+  <div class="matlab-box">
+    <div class="matlab-title">Exponential Decay</div>
+    <div class="matlab-code">
+      <code>
+x = 0:0.1:10;
+y = exp(-x);
+
+plot(x,y);
+xlabel('x');
+ylabel('e^{-x}');
+title('Exponential Decay');
+      </code>
+    </div>
+    <div class="matlab-explain">
+      Demonstrates exponential decay used in physics and engineering.
+    </div>
+  </div>
+  <!-- SCREENSHOT BELOW THE CODE -->
+<img src="matlab3.png" alt="MATLAB Output Screenshot" class="matlab-img">
+
+
+  <!-- PDF -->
+  <div class="pdf-box">
+   <a href="matlab-certificate.pdf" target="_blank" class="btn btn-primary">
+  View MATLAB Certificate (PDF)
+</a>
+
+  </div>
+
+  <!-- Navigation -->
+  <div class="nav-btns">
+    <a href="index.h
